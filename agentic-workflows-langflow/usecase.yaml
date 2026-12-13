@@ -1,0 +1,29 @@
+apiVersion: fde-enabler/v1
+kind: UseCase
+
+metadata:
+  id: agentic-workflows-langflow
+  name: Basic Agent Langflow Demo on HPE Private Cloud AI
+  description: Deploy a Basic Agent Langflow Demo on HPE Private Cloud AI
+  category: Generative AI
+
+spec:
+  chart:
+    path: helm-chart
+
+  project:
+    allowExisting: true
+    allowCreate: true
+
+  models:
+    - role: llm
+      required: true
+      sources:
+        - existing
+        - catalog
+    
+    - role: embedding
+      required: true
+      sources:
+        - existing
+        - catalog        
