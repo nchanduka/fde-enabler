@@ -4,7 +4,6 @@
     "tier": "l40s",
 	"modeljson": {
       "name": "qwen2.5-vl-32b-instruct-awq",
-      "version": 1,
       "description": "Qwen2.5-VL-32B-Instruct-AWQ with VLLM",
       "project": null,
       "registry": null,
@@ -54,7 +53,6 @@
     "tier": "h200",
 	"modeljson": {
       "name": "deepseek-v4-flash-0731",
-      "version": 1,
       "description": "DeepSeek-V4-Flash-0731 with SGLang TP4, fp8_e4m3 KV cache, DSPARK speculative decoding and Marlin MoE runner",
       "project": null,
       "registry": null,
