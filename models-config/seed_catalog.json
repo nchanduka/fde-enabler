@@ -82,7 +82,7 @@
 		"--port",
  	    "8080",
 		"--tensor-parallel-size",
-		"2"
+		"2",
  	    "--gpu_memory_utilization",
  	    "0.90",
  	    "--dtype",
